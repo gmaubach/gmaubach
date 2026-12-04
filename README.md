@@ -1,11 +1,20 @@
 # RF17DA (Georg Maubach)
 
-**Research · Product · Data · IT · AI**: I turn open business questions into evidence-based decisions and working solutions. 25+ years in Corporate and Fintech.
+**Research · Product · Data · IT · AI**
+
+I turn open business questions into evidence-based decisions and working solutions. 25+ years in Corporate and Fintech.
 
 ## How I work
 
 **Research → Decision → Solution.**
-I start where the problem is not yet clearly defined: I research the facts, structure the question and make it decidable. Then I build the solution - from the data model to the working application — and document every decision so the result stays traceable.
+
+I start where the problem is not yet clearly defined:
+
+1. I research the facts
+2. structure the question and
+3. make it decidable.
+
+Then I build the solution: From the data model to the working application and document every decision so the result stays traceable.
 
 ## What I do
 
@@ -26,7 +35,7 @@ I start where the problem is not yet clearly defined: I research the facts, stru
 
 ## Currently
 
-- *In development* **Contextual Financial Structure Analysis**: is an analysis service that places a company's current financial figures in the context of its own history.
+- **Contextual Financial Structure Analysis** (*in development*): is an analysis service that places a company's current financial figures in the context of its own history.
 - **Trading research**: A high-precision value store for stock price data *(in use)*; trading plans for ETFs, stocks and options *(in development)*.
 - **Enlightening Business Counsel**: Consulting for complex business decisions: from an unclear problem to a clear, actionable decision.
 - **AI-assisted development**: A self-developed process: every step reviewed, every decision documented. AI speed with verifiable quality.
@@ -35,7 +44,7 @@ I start where the problem is not yet clearly defined: I research the facts, stru
 
 | Hiring | Consulting |
 |---|---|
-| Open to permanent roles as Business Analyst, Solution Architect, AI Use Case Manager or Research / Product Manager. | Available for projects in financial analysis, data and process architecture, and decision support. |
+| Open to permanent roles as Business Analyst, Data Processing Expert, Solution Architect, AI Use Case Manager or Research / Product Manager. | Available for projects in financial analysis, data and process architecture, and decision support. |
 
 ## Contact
 
