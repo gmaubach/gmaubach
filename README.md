@@ -35,10 +35,12 @@ Then I build the solution: From the data model to the working application and do
 
 ## Currently
 
+- **[Codetags Convention](https://github.com/gmaubach/codetags-convention)** (*released, v1.0.0*): A convention for TODO, FIXME and resume markers in code: parseable like structured log lines, safe in any language, and the build fails when a marker slips out of its comment.
 - **Contextual Financial Structure Analysis** (*in development*): is an analysis service that places a company's current financial figures in the context of its own history.
 - **Trading research**: A high-precision value store for stock price data *(in use)*; trading plans for ETFs, stocks and options *(in development)*.
 - **Enlightening Business Counsel**: Consulting for complex business decisions: from an unclear problem to a clear, actionable decision.
 - **AI-assisted development**: A self-developed process: every step reviewed, every decision documented. AI speed with verifiable quality.
+Example: [Codetags Convention](https://github.com/gmaubach/codetags-convention).
 
 ## Work with me
 
